@@ -1,0 +1,83 @@
+gemini-4-hydrogen
+Listening on http://127.0.0.1:3000
+[tool executed] tavily_search completed
+[tool executed] tavily_search completed
+[tool executed] tavily_search completed
+[tool executed] tavily_search completed
+[upstream] Failed to generate answer for /career/analyze
+[upstream] Failed to generate answer for /career/analyze
+[upstream] Failed to generate answer for /career/analyze
+[upstream] Failed to generate answer for /helpdesk/chat
+[upstream] Failed to generate answer for /helpdesk/chat
+[upstream] Failed to generate answer for /helpdesk/chat
+[upstream] Failed to generate answer for /helpdesk/chat
+[upstream] Failed to generate answer for /helpdesk/chat
+[upstream] Failed to generate answer for /helpdesk/chat
+[upstream] Failed to generate answer for /expenses/chat
+[upstream] Failed to generate answer for /expenses/chat
+[upstream] Failed to generate answer for /expenses/chat
+[upstream] Failed to generate answer for /expenses/chat
+[upstream] Failed to generate answer for /expenses/chat
+[upstream] Failed to generate answer for /expenses/chat
+[upstream] Failed to generate answer for /expenses/chat
+[upstream] Failed to generate answer for /shopping/chat
+[upstream] Failed to generate answer for /shopping/chat
+[upstream] Failed to generate answer for /shopping/chat
+[upstream] Failed to generate answer for /shopping/chat
+[upstream] Failed to generate answer for /shopping/chat
+[upstream] Failed to generate answer for /shopping/chat
+[upstream] Failed to generate answer for /shopping/chat
+
+gemini-3.5-flash-lite
+Listening on http://127.0.0.1:3002
+[tool executed] tavily_search completed
+[upstream] Failed to generate answer for /career/analyze
+[tool executed] tavily_search completed
+[upstream] Failed to generate answer for /career/analyze
+[tool executed] tavily_search completed
+[upstream] Failed to generate answer for /career/analyze
+[tool executed] tavily_search completed
+[upstream] Failed to generate answer for /career/analyze
+[tool executed] get_university_information fields: topic
+[tool executed] get_university_information fields: topic
+[tool executed] get_university_information fields: topic
+[tool executed] get_university_information fields: topic
+[tool executed] get_university_information fields: topic
+[tool executed] get_university_information fields: topic
+[tool executed] get_university_information fields: topic
+
+gemini-3.1-flash-lite
+Listening on http://127.0.0.1:3003
+[tool executed] get_total_expenses fields: (none)
+[tool executed] get_category_expenses fields: category
+[tool executed] get_expense_breakdown fields: (none)
+[tool executed] get_budget_status fields: (none)
+[tool executed] get_budget_status fields: proposedAmount
+[tool executed] get_expense_breakdown fields: (none)
+[tool executed] get_category_expenses fields: category
+[tool executed] search_product fields: productName
+[tool executed] filter_products fields: category,maxPrice
+[tool executed] check_stock fields: productName
+[tool executed] filter_products fields: category,maxPrice,minRamGB
+[tool executed] filter_products fields: category
+[tool executed] tavily_search completed
+[upstream] Failed to generate answer for /shopping/chat
+[tool executed] filter_products fields: category,maxPrice
+[tool executed] filter_products fields: category,maxPrice
+
+gemini-3.5-flash-lite, revised prompt
+Listening on http://127.0.0.1:3004
+[tool executed] tavily_search completed
+[tool executed] tavily_search completed
+[tool executed] tavily_search completed
+[upstream] Failed to generate answer for /career/analyze
+[tool executed] tavily_search completed
+
+gemini-3.5-flash-lite, final retry
+Listening on http://127.0.0.1:3004
+[tool executed] tavily_search completed
+
+gemini-3.1-flash-lite, final retry
+Listening on http://127.0.0.1:3003
+[tool executed] search_product fields: productName
+[tool executed] tavily_search completed
